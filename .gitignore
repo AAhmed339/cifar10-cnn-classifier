@@ -1,0 +1,20 @@
+# Dataset (downloaded on demand)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Notebook artefacts
+.ipynb_checkpoints/
+/better_cnn.pth
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
